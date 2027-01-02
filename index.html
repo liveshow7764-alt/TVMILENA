@@ -2,6 +2,7 @@
 <html lang="bg">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
   html, body {
     margin: 0;
@@ -11,36 +12,21 @@
     overflow: hidden;
     background: transparent;
   }
-  .tv-box {
-    position: fixed;
-    top: 75px;
-    left: 10px;
-    width: 265px;
-    height: 520px;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 0 20px rgba(0,0,0,0.8);
-    border: 2px solid #e854af;
-    background: #0b0f19;
-  }
   iframe {
-    width: 408px;
-    height: 800px;
+    width: 100%;
+    height: 100%;
     border: none;
-    transform: scale(0.65);
-    transform-origin: top left;
+    background: transparent;
     pointer-events: auto;
   }
 </style>
 </head>
 <body>
-  <div class="tv-box">
-    <iframe 
-      src="https://tv.pozdrav.eu/index2.html" 
-      allow="autoplay; fullscreen" 
-      sandbox="allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation"
-      allowfullscreen>
-    </iframe>
-  </div>
+  <iframe 
+    src="https://pozdrav.eu" 
+    allow="autoplay; fullscreen" 
+    sandbox="allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation"
+    allowfullscreen>
+  </iframe>
 </body>
 </html>
