@@ -3,17 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <style>
-  .tv-box {
-    box-sizing: border-box;
-    position: fixed;
-    top: 160px;
-    left: 6px;
-    width: 268px;
-    height: 153px;
-    border-radius: 14px;
-    overflow: hidden;
-    background: transparent;
-  }
   html, body {
     margin: 0;
     padding: 0;
@@ -22,16 +11,31 @@
     overflow: hidden;
     background: transparent;
   }
+  .tv-box {
+    box-sizing: border-box;
+    position: fixed;
+    top: 160px;
+    left: 6px;
+    width: 268px;
+    height: 153px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+    border: 2px solid #e854af;
+    background: #000;
+  }
+  iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+    pointer-events: auto;
+  }
 </style>
 </head>
 <body>
   <div class="tv-box">
-    <iframe 
-      src="https://tv.pozdrav.eu/index2.html" 
-      allow="autoplay; fullscreen" 
-      sandbox="allow-forms allow-modals allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation"
-      allowfullscreen>
-    </iframe>
+    <iframe src="https://tv.pozdrav.eu/index2.html" allow="autoplay; fullscreen" allowfullscreen></iframe>
   </div>
 </body>
 </html>
